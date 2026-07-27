@@ -14,8 +14,7 @@ RFSD_analysis/
 │   ├── histograms_log.png
 │   ├── correlation_matrix.png
 │   └── scatter_revenue_cost.png
-├── data/                     # Локальный кэш (опционально, в .gitignore)
-├── requirements.txt          # Зависимости Python
+├── requirements.txt          # Зависимости Python (также зависимости для локального юпитера)
 ├── .gitignore
 └── README.md
 ```
